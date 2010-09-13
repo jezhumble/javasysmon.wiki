@@ -1,6 +1,6 @@
-See the README for detailed information on the project.
+JavaSysMon reports useful system performance metrics cross-platform. It comes in the form of a single JAR file. See the README for detailed information on the project.
 
-The current aim is to provide cross-platform support for useful performance metrics. Currently we report:
+Currently it reports:
 
 * Uptime
 * Total and free RAM
