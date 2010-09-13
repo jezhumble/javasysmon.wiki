@@ -9,8 +9,6 @@ The current aim is to provide cross-platform support for useful performance metr
 * CPU frequency
 * Number of CPUs
 
-If you're interested in adding support for a new platform, check out [[Adding support for a new platform]].
-
 If you want to add support for more metrics, the main goal is to be cross-platform. So unless someone wants to write some C to calculate load averages in Windows, for example, I won't be putting load averages in.
 
 Here are the ones I would like to support in future:
@@ -18,6 +16,12 @@ Here are the ones I would like to support in future:
 * Network usage (bytes in / bytes out)
 * Disk IO (bytes in / bytes out)
 * Processes (pid, uid, command, cpu usage, memory usage, total run time - again, whatever represents the lowest common denominator cross-platform)
+
+h2. Supported platforms
+
+Supported platforms are Windows, Mac OS X, and Linux. Solaris is coming soon. If you're interested in adding support for a new platform, check out [[Adding support for a new platform]]. The more, the merrier.
+
+The Java stuff is designed to work on Java 1.4 and higher (hence, sadly, no JUnit 4)
 
 h2. License
 
