@@ -1,7 +1,8 @@
-JavaSysMon reports useful system performance metrics cross-platform. You can think of it as a cross-platform library for the UNIX `top' command. It comes in the form of a single JAR file. See the "README":http://github.com/jezhumble/javasysmon/blob/master/README for detailed information on the project.
+JavaSysMon manages processes and reports useful system performance metrics cross-platform. You can think of it as a cross-platform version of the UNIX `top' command, along with the ability to kill processes. It comes in the form of a single JAR file. See the "README":http://github.com/jezhumble/javasysmon/blob/master/README and the "JavaDoc":http://jezhumble.github.com/javasysmon/ for detailed information on the project.
 
 Currently it reports:
 
+* Process table (also available as a tree), including pid, ppid, name, command line, user, process size, resident process size, user time, and kernel time.
 * Uptime
 * Current process's pid
 * Total and free RAM
@@ -10,7 +11,7 @@ Currently it reports:
 * CPU frequency
 * Number of CPUs
 
-Work in progress (Linux only, with poor exception handling): Process info (pid, parent pid, user, command, cpu ticks, resident memory, total memory - again, whatever represents the lowest common denominator cross-platform)
+The library also provides support for killing processes, killing a process tree, and visiting processes.
 
 If you want to add support for more metrics, the main goal is to be cross-platform. So unless someone wants to write some C to calculate load averages in Windows, for example, I won't be putting load averages in (note that you can get load averages in Java 6 from "OperatingSystemMXBean":http://java.sun.com/javase/6/docs/api/java/lang/management/OperatingSystemMXBean.html#getSystemLoadAverage() )
 
@@ -18,6 +19,8 @@ Here are the ones I would like to support in future:
 
 * Network usage (bytes in / bytes out)
 * Disk IO (bytes in / bytes out)
+* Process environment variables
+* Process start time
 
 h2. Supported platforms
 
