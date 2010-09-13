@@ -2,6 +2,14 @@ JavaSysMon is designed to provide an OS-independent way to get live system infor
 
 Currently it supports Mac OS X (PowerPC, Intel 32 bit and Intel 64 bit). Support for Windows and Linux will be added shortly; Solaris should follow a little later. Ultimately we aim to support everything from AIX to Android.
 
+h2. Get started
+
+Run ant, and then:
+
+@java -jar target/javasysmon.jar@
+
+h2. Using the library from code
+
 Simply put the jar in your classpath, and use it like this:
 
 @import com.jezhumble.javasysmon.JavaSysMon;@
@@ -10,6 +18,12 @@ Simply put the jar in your classpath, and use it like this:
 @long totalMemory = monitor.totalMemory();@
 @long freeMemory = monitor.freeMemory();@
 
-Currently only cpuUsage is supported.
+h2. Current support
+
+* Currently only supports Mac OS X (PowerPC, Intel 32 bit and Intel 64 bit)
+* Currently only cpuUsage is supported.
+* Supports Java 1.4 and above
+
+h2. License
 
 JavaSysMon is BSD licensed.
