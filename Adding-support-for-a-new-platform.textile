@@ -1,0 +1,20 @@
+To add support for a new platform, you need to write a new class that implements the interface @com.jezhumble.javasysmon.Monitor@. The class needs to be instantiated in the static initializing block in @com.jezhumble.javasysmon.JavaSysMon@.
+
+You need to write a zero-argument constructor in your new class that does two things:
+
+* calls @JavaSysMon.addSupportedConfig@ with a string describing the platform your new class supports
+* checks if it is running on a supported platform, and calls @JavaSysMon.setMonitor@ with an instance of itself if so
+
+Take a look at some of the existing classes that implement @Monitor@ to see how to do this. 
+
+Then of course you actually need to implement the interface.
+
+h2. Support which only requires Java code
+
+This is the easiest option. Take a look at LinuxSystemMonitor for an example of this. You just need to implement the @Monitor@ interface.
+
+h2. Support that requires native code
+
+You'll need to mess with JNI to get this working. First of all, create a class which implements Monitor, but makes the necessary methods native (see @MacOsXMonitor@ for an example). Then run @ant@ to build the project, and run @javah@ from within the @target@ directory with the fully qualified class name as an argument. This will generate a header file.
+
+You'll then need to implement the code for your header file, compile it, and put the native library inside @lib/native@ (make sure you check this in). You can then run @ant@ again to package up the jar and test it.
