@@ -6,6 +6,8 @@ h2. Download latest
 
 The current version of JavaSysMon is 0.1, released December 19th. You can get it "here":http://github.com/jezhumble/javasysmon/downloads
 
+Run it with @java -jar@
+
 h2. Building and running
 
 Run ant, and then:
