@@ -19,6 +19,8 @@ long totalMemory = monitor.totalMemory();
 long freeMemory = monitor.freeMemory();
 long totalSwap = monitor.totalSwap();
 long freeSwap = monitor.freeSwap();
+int numCpus = monitor.numCpus();
+long cpuFrequency = monitor.cpuFrequency();
 
 h2. Current support
 
