@@ -19,7 +19,7 @@ Here are the ones I would like to support in future:
 
 h2. Supported platforms
 
-Supported platforms are Windows, Mac OS X, and Linux. Solaris is coming soon. If you're interested in adding support for a new platform, check out [[Adding support for a new platform]]. The more, the merrier.
+Supported platforms are Windows, Mac OS X, Linux, and Solaris. If you're interested in adding support for a new platform, check out [[Adding support for a new platform]]. The more, the merrier.
 
 The Java stuff is designed to work on Java 1.4 and higher (hence, sadly, no JUnit 4)
 
