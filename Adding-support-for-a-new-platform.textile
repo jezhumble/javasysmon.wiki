@@ -17,4 +17,6 @@ h2. Support that requires native code
 
 You'll need to mess with JNI to get this working. First of all, create a class which implements Monitor, but makes the necessary methods native (see @MacOsXMonitor@ for an example). Then run @ant@ to build the project, and run @javah@ from within the @target@ directory with the fully qualified class name as an argument. This will generate a header file.
 
-You'll then need to implement the code for your header file, compile it, and put the native library inside @lib/native@ (make sure you check this in). You can then run @ant@ again to package up the jar and test it.
+Create a directory at the root level named after the platform you're supporting, and copy the header there. Put all the code required to create the native library there, and check it in.
+
+Once you have a native library, copy it inside @lib/native@, and check it in. You can then run @ant@ again to package up the jar and test it.
