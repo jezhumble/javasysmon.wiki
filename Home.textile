@@ -4,9 +4,10 @@ Currently it supports Mac OS X (PowerPC, Intel 32 bit and Intel 64 bit). Support
 
 Simply put the jar in your classpath, and use it like this:
 
-@JavaSysMon monitor = new JavaSysMon();
-float cpuUsage = monitor.cpuUsage();
-long totalMemory = monitor.totalMemory();
-long freeMemory = monitor.freeMemory();@
+@import com.jezhumble.javasysmon.JavaSysMon;@
+@JavaSysMon monitor = new JavaSysMon();@
+@float cpuUsage = monitor.cpuUsage();@
+@long totalMemory = monitor.totalMemory();@
+@long freeMemory = monitor.freeMemory();@
 
 Currently only cpuUsage is supported.
