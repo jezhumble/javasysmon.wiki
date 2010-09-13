@@ -1,4 +1,4 @@
-JavaSysMon reports useful system performance metrics cross-platform. It comes in the form of a single JAR file. See the README for detailed information on the project.
+JavaSysMon reports useful system performance metrics cross-platform. It comes in the form of a single JAR file. See the "README":http://github.com/jezhumble/javasysmon/blob/master/README for detailed information on the project.
 
 Currently it reports:
 
