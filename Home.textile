@@ -2,6 +2,8 @@ JavaSysMon is designed to provide an OS-independent way to get live system infor
 
 Currently it supports Mac OS X, Linux, and Windows. Support for Solaris is planned next. Ultimately we aim to support everything from AIX to Android.
 
+If you're interested in adding support for a new platform, check out [[Adding support for a new platform]].
+
 h2. Download latest
 
 The current version of JavaSysMon is 0.1, released December 19th. You can get it "here":http://github.com/jezhumble/javasysmon/downloads
