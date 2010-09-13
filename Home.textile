@@ -1,4 +1,4 @@
-JavaSysMon manages processes and reports useful system performance metrics cross-platform. You can think of it as a cross-platform version of the UNIX `top' command, along with the ability to kill processes. It comes in the form of a single JAR file. See the "README":http://github.com/jezhumble/javasysmon/blob/master/README and the "JavaDoc":http://jezhumble.github.com/javasysmon/ for detailed information on the project.
+JavaSysMon manages processes and reports useful system performance metrics cross-platform. You can think of it as a cross-platform version of the UNIX `top' command, along with the ability to kill processes. It comes in the form of a single JAR file, which allows the native code to be hidden away so you never need to worry about it. See the "JavaDoc":http://jezhumble.github.com/javasysmon/ for detailed information on the API.
 
 Currently it reports:
 
