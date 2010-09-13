@@ -16,7 +16,7 @@ Here are the ones I would like to support in future:
 
 * Network usage (bytes in / bytes out)
 * Disk IO (bytes in / bytes out)
-* Processes (pid, uid, command, cpu usage, memory usage, total run time - again, whatever represents the lowest common denominator cross-platform)
+* Processes (pid, parent pid, user, command, cpu ticks, resident memory, total memory - again, whatever represents the lowest common denominator cross-platform)
 
 h2. Supported platforms
 
