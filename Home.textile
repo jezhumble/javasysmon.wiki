@@ -9,7 +9,7 @@ Currently it reports:
 * CPU frequency
 * Number of CPUs
 
-If you want to add support for more metrics, the main goal is to be cross-platform. So unless someone wants to write some C to calculate load averages in Windows, for example, I won't be putting load averages in.
+If you want to add support for more metrics, the main goal is to be cross-platform. So unless someone wants to write some C to calculate load averages in Windows, for example, I won't be putting load averages in (note that you can get load averages in "Java 6":http://java.sun.com/javase/6/docs/api/java/lang/management/OperatingSystemMXBean.html#getSystemLoadAverage() )
 
 Here are the ones I would like to support in future:
 
