@@ -21,7 +21,6 @@ Simply put the jar in your classpath, and use it like this:
 h2. Current support
 
 * Currently only supports Mac OS X (PowerPC, Intel 32 bit and Intel 64 bit)
-* Currently only cpuUsage is supported.
 * Supports Java 1.4 and above
 
 h2. License
