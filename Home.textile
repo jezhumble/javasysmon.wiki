@@ -3,6 +3,7 @@ JavaSysMon reports useful system performance metrics cross-platform. It comes in
 Currently it reports:
 
 * Uptime
+* Current process's pid
 * Total and free RAM
 * Total and free swap
 * CPU usage
