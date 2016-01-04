@@ -31,3 +31,8 @@ The Java stuff is designed to work on Java 1.4 and higher (hence, sadly, no JUni
 h2. License
 
 JavaSysMon is BSD licensed (to be precise: the FreeBSD 2-clause license).
+
+## Java Standard Edition Java SE Java Enterprise Edition Training Courses
+
+*"Java Training in Chennai":http://wisentechnologies.com/it-courses/java-training.aspx
+*"Java Training Institutes in Chennai":http://wisentechnologies.com/it-courses/java-training.aspx
